@@ -1,0 +1,8 @@
+C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\ast.cpp;C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\x64\Debug\ast.obj
+C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\dot_generator.cpp;C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\x64\Debug\dot_generator.obj
+C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\ir.cpp;C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\x64\Debug\ir.obj
+C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\lexer.cpp;C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\x64\Debug\lexer.obj
+C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\main.cpp;C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\x64\Debug\main.obj
+C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\optimizer.cpp;C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\x64\Debug\optimizer.obj
+C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\parser.cpp;C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\x64\Debug\parser.obj
+C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\rtlil_generator.cpp;C:\Users\26747\source\repos\VerilogCompiler\VerilogCompiler\x64\Debug\rtlil_generator.obj
